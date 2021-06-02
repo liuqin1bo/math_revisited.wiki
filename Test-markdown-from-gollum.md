@@ -1,0 +1,1 @@
+functional test for gollum and then git add, commit, push.
